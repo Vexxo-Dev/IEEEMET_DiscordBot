@@ -1,0 +1,1296 @@
+{
+  "version": 1,
+  "roles": [
+    {
+      "key": "officers",
+      "name": "Officers",
+      "color": "#F2A93B",
+      "hoist": true,
+      "mentionable": true,
+      "permissions": [
+        "ManageMessages",
+        "MentionEveryone",
+        "MoveMembers"
+      ]
+    },
+    {
+      "key": "mentor-uiux",
+      "name": "UI/UX Design Mentor",
+      "color": "#EC4899",
+      "hoist": true,
+      "mentionable": true,
+      "permissions": [
+        "MoveMembers"
+      ]
+    },
+    {
+      "key": "mentor-mobile",
+      "name": "Mobile App Development Mentor",
+      "color": "#3B82F6",
+      "hoist": true,
+      "mentionable": true,
+      "permissions": [
+        "MoveMembers"
+      ]
+    },
+    {
+      "key": "mentor-aiml",
+      "name": "AI & Machine Learning Mentor",
+      "color": "#8B5CF6",
+      "hoist": true,
+      "mentionable": true,
+      "permissions": [
+        "MoveMembers"
+      ]
+    },
+    {
+      "key": "mentor-data",
+      "name": "Data Analysis Mentor",
+      "color": "#14B8A6",
+      "hoist": true,
+      "mentionable": true,
+      "permissions": [
+        "MoveMembers"
+      ]
+    },
+    {
+      "key": "mentor-fullstack",
+      "name": "Full Stack Development Mentor",
+      "color": "#2FBF71",
+      "hoist": true,
+      "mentionable": true,
+      "permissions": [
+        "MoveMembers"
+      ]
+    },
+    {
+      "key": "mentor-cybersecurity",
+      "name": "Cybersecurity Mentor",
+      "color": "#E4572E",
+      "hoist": true,
+      "mentionable": true,
+      "permissions": [
+        "MoveMembers"
+      ]
+    },
+    {
+      "key": "mentor-backend",
+      "name": "Backend Development Mentor",
+      "color": "#64748B",
+      "hoist": true,
+      "mentionable": true,
+      "permissions": [
+        "MoveMembers"
+      ]
+    },
+    {
+      "key": "mentor-frontend",
+      "name": "Frontend Development Mentor",
+      "color": "#06B6D4",
+      "hoist": true,
+      "mentionable": true,
+      "permissions": [
+        "MoveMembers"
+      ]
+    },
+    {
+      "key": "members-uiux",
+      "name": "UI/UX Design Members",
+      "color": "#EC4899",
+      "hoist": false,
+      "mentionable": false,
+      "permissions": []
+    },
+    {
+      "key": "members-mobile",
+      "name": "Mobile App Development Members",
+      "color": "#3B82F6",
+      "hoist": false,
+      "mentionable": false,
+      "permissions": []
+    },
+    {
+      "key": "members-aiml",
+      "name": "AI & Machine Learning Members",
+      "color": "#8B5CF6",
+      "hoist": false,
+      "mentionable": false,
+      "permissions": []
+    },
+    {
+      "key": "members-data",
+      "name": "Data Analysis Members",
+      "color": "#14B8A6",
+      "hoist": false,
+      "mentionable": false,
+      "permissions": []
+    },
+    {
+      "key": "members-fullstack",
+      "name": "Full Stack Development Members",
+      "color": "#2FBF71",
+      "hoist": false,
+      "mentionable": false,
+      "permissions": []
+    },
+    {
+      "key": "members-cybersecurity",
+      "name": "Cybersecurity Members",
+      "color": "#E4572E",
+      "hoist": false,
+      "mentionable": false,
+      "permissions": []
+    },
+    {
+      "key": "members-backend",
+      "name": "Backend Development Members",
+      "color": "#64748B",
+      "hoist": false,
+      "mentionable": false,
+      "permissions": []
+    },
+    {
+      "key": "members-frontend",
+      "name": "Frontend Development Members",
+      "color": "#06B6D4",
+      "hoist": false,
+      "mentionable": false,
+      "permissions": []
+    }
+  ],
+  "categories": [
+    {
+      "key": "welcome",
+      "name": "Welcome",
+      "channels": [
+        {
+          "key": "start-here",
+          "name": "start-here",
+          "type": "text",
+          "topic": "New here? Read this first. Link your Discord account from the email we sent you.",
+          "readOnlyRoles": [
+            "mentor-uiux",
+            "mentor-mobile",
+            "mentor-aiml",
+            "mentor-data",
+            "mentor-fullstack",
+            "mentor-cybersecurity",
+            "mentor-backend",
+            "mentor-frontend",
+            "members-uiux",
+            "members-mobile",
+            "members-aiml",
+            "members-data",
+            "members-fullstack",
+            "members-cybersecurity",
+            "members-backend",
+            "members-frontend"
+          ]
+        },
+        {
+          "key": "rules",
+          "name": "rules",
+          "type": "text",
+          "topic": "Camp rules. Please read them.",
+          "readOnlyRoles": [
+            "mentor-uiux",
+            "mentor-mobile",
+            "mentor-aiml",
+            "mentor-data",
+            "mentor-fullstack",
+            "mentor-cybersecurity",
+            "mentor-backend",
+            "mentor-frontend",
+            "members-uiux",
+            "members-mobile",
+            "members-aiml",
+            "members-data",
+            "members-fullstack",
+            "members-cybersecurity",
+            "members-backend",
+            "members-frontend"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "info",
+      "name": "Camp Info",
+      "channels": [
+        {
+          "key": "announcements",
+          "name": "announcements",
+          "type": "text",
+          "topic": "Official camp news. Only officers can post.",
+          "readOnlyRoles": [
+            "mentor-uiux",
+            "mentor-mobile",
+            "mentor-aiml",
+            "mentor-data",
+            "mentor-fullstack",
+            "mentor-cybersecurity",
+            "mentor-backend",
+            "mentor-frontend",
+            "members-uiux",
+            "members-mobile",
+            "members-aiml",
+            "members-data",
+            "members-fullstack",
+            "members-cybersecurity",
+            "members-backend",
+            "members-frontend"
+          ],
+          "privateRoles": [
+            "officers",
+            "mentor-uiux",
+            "mentor-mobile",
+            "mentor-aiml",
+            "mentor-data",
+            "mentor-fullstack",
+            "mentor-cybersecurity",
+            "mentor-backend",
+            "mentor-frontend",
+            "members-uiux",
+            "members-mobile",
+            "members-aiml",
+            "members-data",
+            "members-fullstack",
+            "members-cybersecurity",
+            "members-backend",
+            "members-frontend"
+          ]
+        },
+        {
+          "key": "schedule",
+          "name": "schedule",
+          "type": "text",
+          "topic": "Session times and the weekly plan.",
+          "readOnlyRoles": [
+            "mentor-uiux",
+            "mentor-mobile",
+            "mentor-aiml",
+            "mentor-data",
+            "mentor-fullstack",
+            "mentor-cybersecurity",
+            "mentor-backend",
+            "mentor-frontend",
+            "members-uiux",
+            "members-mobile",
+            "members-aiml",
+            "members-data",
+            "members-fullstack",
+            "members-cybersecurity",
+            "members-backend",
+            "members-frontend"
+          ],
+          "privateRoles": [
+            "officers",
+            "mentor-uiux",
+            "mentor-mobile",
+            "mentor-aiml",
+            "mentor-data",
+            "mentor-fullstack",
+            "mentor-cybersecurity",
+            "mentor-backend",
+            "mentor-frontend",
+            "members-uiux",
+            "members-mobile",
+            "members-aiml",
+            "members-data",
+            "members-fullstack",
+            "members-cybersecurity",
+            "members-backend",
+            "members-frontend"
+          ]
+        },
+        {
+          "key": "resources",
+          "name": "resources",
+          "type": "text",
+          "topic": "Slides, recordings and useful links for everyone.",
+          "readOnlyRoles": [
+            "mentor-uiux",
+            "mentor-mobile",
+            "mentor-aiml",
+            "mentor-data",
+            "mentor-fullstack",
+            "mentor-cybersecurity",
+            "mentor-backend",
+            "mentor-frontend",
+            "members-uiux",
+            "members-mobile",
+            "members-aiml",
+            "members-data",
+            "members-fullstack",
+            "members-cybersecurity",
+            "members-backend",
+            "members-frontend"
+          ],
+          "privateRoles": [
+            "officers",
+            "mentor-uiux",
+            "mentor-mobile",
+            "mentor-aiml",
+            "mentor-data",
+            "mentor-fullstack",
+            "mentor-cybersecurity",
+            "mentor-backend",
+            "mentor-frontend",
+            "members-uiux",
+            "members-mobile",
+            "members-aiml",
+            "members-data",
+            "members-fullstack",
+            "members-cybersecurity",
+            "members-backend",
+            "members-frontend"
+          ]
+        },
+        {
+          "key": "qa",
+          "name": "q-and-a",
+          "type": "text",
+          "topic": "Ask your questions about the camp here.",
+          "privateRoles": [
+            "officers",
+            "mentor-uiux",
+            "mentor-mobile",
+            "mentor-aiml",
+            "mentor-data",
+            "mentor-fullstack",
+            "mentor-cybersecurity",
+            "mentor-backend",
+            "mentor-frontend",
+            "members-uiux",
+            "members-mobile",
+            "members-aiml",
+            "members-data",
+            "members-fullstack",
+            "members-cybersecurity",
+            "members-backend",
+            "members-frontend"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "community",
+      "name": "Community",
+      "channels": [
+        {
+          "key": "general",
+          "name": "general",
+          "type": "text",
+          "topic": "General chat for all members.",
+          "privateRoles": [
+            "officers",
+            "mentor-uiux",
+            "mentor-mobile",
+            "mentor-aiml",
+            "mentor-data",
+            "mentor-fullstack",
+            "mentor-cybersecurity",
+            "mentor-backend",
+            "mentor-frontend",
+            "members-uiux",
+            "members-mobile",
+            "members-aiml",
+            "members-data",
+            "members-fullstack",
+            "members-cybersecurity",
+            "members-backend",
+            "members-frontend"
+          ]
+        },
+        {
+          "key": "introductions",
+          "name": "introductions",
+          "type": "text",
+          "topic": "Say hi: name, university, track.",
+          "privateRoles": [
+            "officers",
+            "mentor-uiux",
+            "mentor-mobile",
+            "mentor-aiml",
+            "mentor-data",
+            "mentor-fullstack",
+            "mentor-cybersecurity",
+            "mentor-backend",
+            "mentor-frontend",
+            "members-uiux",
+            "members-mobile",
+            "members-aiml",
+            "members-data",
+            "members-fullstack",
+            "members-cybersecurity",
+            "members-backend",
+            "members-frontend"
+          ]
+        },
+        {
+          "key": "help-desk",
+          "name": "help-desk",
+          "type": "text",
+          "topic": "Problem with your account, attendance or a session? Ask the officers here.",
+          "privateRoles": [
+            "officers",
+            "mentor-uiux",
+            "mentor-mobile",
+            "mentor-aiml",
+            "mentor-data",
+            "mentor-fullstack",
+            "mentor-cybersecurity",
+            "mentor-backend",
+            "mentor-frontend",
+            "members-uiux",
+            "members-mobile",
+            "members-aiml",
+            "members-data",
+            "members-fullstack",
+            "members-cybersecurity",
+            "members-backend",
+            "members-frontend"
+          ]
+        },
+        {
+          "key": "showcase",
+          "name": "showcase",
+          "type": "text",
+          "topic": "Share what you build.",
+          "privateRoles": [
+            "officers",
+            "mentor-uiux",
+            "mentor-mobile",
+            "mentor-aiml",
+            "mentor-data",
+            "mentor-fullstack",
+            "mentor-cybersecurity",
+            "mentor-backend",
+            "mentor-frontend",
+            "members-uiux",
+            "members-mobile",
+            "members-aiml",
+            "members-data",
+            "members-fullstack",
+            "members-cybersecurity",
+            "members-backend",
+            "members-frontend"
+          ]
+        },
+        {
+          "key": "feedback",
+          "name": "feedback",
+          "type": "text",
+          "topic": "Tell us what works and what does not.",
+          "privateRoles": [
+            "officers",
+            "mentor-uiux",
+            "mentor-mobile",
+            "mentor-aiml",
+            "mentor-data",
+            "mentor-fullstack",
+            "mentor-cybersecurity",
+            "mentor-backend",
+            "mentor-frontend",
+            "members-uiux",
+            "members-mobile",
+            "members-aiml",
+            "members-data",
+            "members-fullstack",
+            "members-cybersecurity",
+            "members-backend",
+            "members-frontend"
+          ]
+        },
+        {
+          "key": "off-topic",
+          "name": "off-topic",
+          "type": "text",
+          "topic": "Everything else.",
+          "privateRoles": [
+            "officers",
+            "mentor-uiux",
+            "mentor-mobile",
+            "mentor-aiml",
+            "mentor-data",
+            "mentor-fullstack",
+            "mentor-cybersecurity",
+            "mentor-backend",
+            "mentor-frontend",
+            "members-uiux",
+            "members-mobile",
+            "members-aiml",
+            "members-data",
+            "members-fullstack",
+            "members-cybersecurity",
+            "members-backend",
+            "members-frontend"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "sessions",
+      "name": "Live Sessions",
+      "channels": [
+        {
+          "key": "session-chat",
+          "name": "session-chat",
+          "type": "text",
+          "topic": "Text chat during camp-wide live sessions.",
+          "privateRoles": [
+            "officers",
+            "mentor-uiux",
+            "mentor-mobile",
+            "mentor-aiml",
+            "mentor-data",
+            "mentor-fullstack",
+            "mentor-cybersecurity",
+            "mentor-backend",
+            "mentor-frontend",
+            "members-uiux",
+            "members-mobile",
+            "members-aiml",
+            "members-data",
+            "members-fullstack",
+            "members-cybersecurity",
+            "members-backend",
+            "members-frontend"
+          ]
+        },
+        {
+          "key": "main-hall",
+          "name": "main-hall",
+          "type": "voice",
+          "privateRoles": [
+            "officers",
+            "mentor-uiux",
+            "mentor-mobile",
+            "mentor-aiml",
+            "mentor-data",
+            "mentor-fullstack",
+            "mentor-cybersecurity",
+            "mentor-backend",
+            "mentor-frontend",
+            "members-uiux",
+            "members-mobile",
+            "members-aiml",
+            "members-data",
+            "members-fullstack",
+            "members-cybersecurity",
+            "members-backend",
+            "members-frontend"
+          ]
+        },
+        {
+          "key": "workshop-1",
+          "name": "workshop-room-1",
+          "type": "voice",
+          "privateRoles": [
+            "officers",
+            "mentor-uiux",
+            "mentor-mobile",
+            "mentor-aiml",
+            "mentor-data",
+            "mentor-fullstack",
+            "mentor-cybersecurity",
+            "mentor-backend",
+            "mentor-frontend",
+            "members-uiux",
+            "members-mobile",
+            "members-aiml",
+            "members-data",
+            "members-fullstack",
+            "members-cybersecurity",
+            "members-backend",
+            "members-frontend"
+          ]
+        },
+        {
+          "key": "workshop-2",
+          "name": "workshop-room-2",
+          "type": "voice",
+          "privateRoles": [
+            "officers",
+            "mentor-uiux",
+            "mentor-mobile",
+            "mentor-aiml",
+            "mentor-data",
+            "mentor-fullstack",
+            "mentor-cybersecurity",
+            "mentor-backend",
+            "mentor-frontend",
+            "members-uiux",
+            "members-mobile",
+            "members-aiml",
+            "members-data",
+            "members-fullstack",
+            "members-cybersecurity",
+            "members-backend",
+            "members-frontend"
+          ]
+        },
+        {
+          "key": "break-room",
+          "name": "break-room",
+          "type": "voice",
+          "privateRoles": [
+            "officers",
+            "mentor-uiux",
+            "mentor-mobile",
+            "mentor-aiml",
+            "mentor-data",
+            "mentor-fullstack",
+            "mentor-cybersecurity",
+            "mentor-backend",
+            "mentor-frontend",
+            "members-uiux",
+            "members-mobile",
+            "members-aiml",
+            "members-data",
+            "members-fullstack",
+            "members-cybersecurity",
+            "members-backend",
+            "members-frontend"
+          ]
+        },
+        {
+          "key": "afk",
+          "name": "afk",
+          "type": "voice",
+          "privateRoles": [
+            "officers",
+            "mentor-uiux",
+            "mentor-mobile",
+            "mentor-aiml",
+            "mentor-data",
+            "mentor-fullstack",
+            "mentor-cybersecurity",
+            "mentor-backend",
+            "mentor-frontend",
+            "members-uiux",
+            "members-mobile",
+            "members-aiml",
+            "members-data",
+            "members-fullstack",
+            "members-cybersecurity",
+            "members-backend",
+            "members-frontend"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "track-uiux",
+      "name": "UI/UX Design",
+      "channels": []
+    },
+    {
+      "key": "track-mobile",
+      "name": "Mobile App Development",
+      "channels": []
+    },
+    {
+      "key": "track-aiml",
+      "name": "AI & Machine Learning",
+      "channels": []
+    },
+    {
+      "key": "track-data",
+      "name": "Data Analysis",
+      "channels": []
+    },
+    {
+      "key": "track-fullstack",
+      "name": "Full Stack Development",
+      "channels": []
+    },
+    {
+      "key": "track-cybersecurity",
+      "name": "Cybersecurity",
+      "channels": []
+    },
+    {
+      "key": "track-backend",
+      "name": "Backend Development",
+      "channels": []
+    },
+    {
+      "key": "track-frontend",
+      "name": "Frontend Development",
+      "channels": []
+    },
+    {
+      "key": "mentors-area",
+      "name": "Mentors",
+      "channels": [
+        {
+          "key": "staff-chat",
+          "name": "staff-chat",
+          "type": "text",
+          "topic": "Officers and mentors talk here.",
+          "privateRoles": [
+            "officers",
+            "mentor-uiux",
+            "mentor-mobile",
+            "mentor-aiml",
+            "mentor-data",
+            "mentor-fullstack",
+            "mentor-cybersecurity",
+            "mentor-backend",
+            "mentor-frontend"
+          ]
+        },
+        {
+          "key": "mentors-lounge",
+          "name": "mentors-lounge",
+          "type": "text",
+          "topic": "Mentors and officers: coordination between tracks.",
+          "privateRoles": [
+            "officers",
+            "mentor-uiux",
+            "mentor-mobile",
+            "mentor-aiml",
+            "mentor-data",
+            "mentor-fullstack",
+            "mentor-cybersecurity",
+            "mentor-backend",
+            "mentor-frontend"
+          ]
+        },
+        {
+          "key": "mentor-guidelines",
+          "name": "mentor-guidelines",
+          "type": "text",
+          "topic": "How we run sessions, how to use AFK, and how to help members.",
+          "readOnlyRoles": [
+            "mentor-uiux",
+            "mentor-mobile",
+            "mentor-aiml",
+            "mentor-data",
+            "mentor-fullstack",
+            "mentor-cybersecurity",
+            "mentor-backend",
+            "mentor-frontend"
+          ],
+          "privateRoles": [
+            "officers",
+            "mentor-uiux",
+            "mentor-mobile",
+            "mentor-aiml",
+            "mentor-data",
+            "mentor-fullstack",
+            "mentor-cybersecurity",
+            "mentor-backend",
+            "mentor-frontend"
+          ]
+        },
+        {
+          "key": "mentors-voice",
+          "name": "mentors-voice",
+          "type": "voice",
+          "privateRoles": [
+            "officers",
+            "mentor-uiux",
+            "mentor-mobile",
+            "mentor-aiml",
+            "mentor-data",
+            "mentor-fullstack",
+            "mentor-cybersecurity",
+            "mentor-backend",
+            "mentor-frontend"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "officers-area",
+      "name": "Officers",
+      "channels": [
+        {
+          "key": "officers-chat",
+          "name": "officers-chat",
+          "type": "text",
+          "topic": "Officers only.",
+          "privateRoles": [
+            "officers"
+          ]
+        },
+        {
+          "key": "announcement-drafts",
+          "name": "announcement-drafts",
+          "type": "text",
+          "topic": "Draft and review announcements before posting.",
+          "privateRoles": [
+            "officers"
+          ]
+        },
+        {
+          "key": "schedule-planning",
+          "name": "schedule-planning",
+          "type": "text",
+          "topic": "Plan sessions, rooms and speakers.",
+          "privateRoles": [
+            "officers"
+          ]
+        },
+        {
+          "key": "registrations",
+          "name": "registrations",
+          "type": "text",
+          "topic": "Acceptances, Discord linking problems, duplicates.",
+          "privateRoles": [
+            "officers"
+          ]
+        },
+        {
+          "key": "attendance-log",
+          "name": "attendance-log",
+          "type": "text",
+          "topic": "Session attendance summaries.",
+          "privateRoles": [
+            "officers"
+          ]
+        },
+        {
+          "key": "incident-reports",
+          "name": "incident-reports",
+          "type": "text",
+          "topic": "Reports about behaviour or safety. Keep it private.",
+          "privateRoles": [
+            "officers"
+          ]
+        },
+        {
+          "key": "tech-support",
+          "name": "tech-support",
+          "type": "text",
+          "topic": "Website, bot and email problems.",
+          "privateRoles": [
+            "officers"
+          ]
+        },
+        {
+          "key": "bot-logs",
+          "name": "bot-logs",
+          "type": "text",
+          "topic": "Bot output and errors.",
+          "privateRoles": [
+            "officers"
+          ]
+        },
+        {
+          "key": "bot-commands",
+          "name": "bot-commands",
+          "type": "text",
+          "topic": "Run bot commands here.",
+          "privateRoles": [
+            "officers"
+          ]
+        },
+        {
+          "key": "officers-voice",
+          "name": "officers-voice",
+          "type": "voice",
+          "privateRoles": [
+            "officers"
+          ]
+        }
+      ]
+    }
+  ],
+  "tracks": [
+    {
+      "key": "uiux",
+      "label": "UI/UX Design",
+      "registrantTrack": "UI/UX Design",
+      "category": "track-uiux",
+      "channels": [
+        {
+          "key": "uiux-chat",
+          "name": "ui-ux-design-chat",
+          "type": "text",
+          "topic": "UI/UX Design: chat for members, mentors and officers.",
+          "privateRoles": [
+            "mentor-uiux",
+            "members-uiux",
+            "officers"
+          ]
+        },
+        {
+          "key": "uiux-tracker",
+          "name": "ui-ux-design-session-tracker",
+          "type": "text",
+          "topic": "UI/UX Design: mentors and officers only. Log attendance, who answered, who was moved to AFK, and notes for each session.",
+          "privateRoles": [
+            "mentor-uiux",
+            "officers"
+          ]
+        },
+        {
+          "key": "uiux-session-voice",
+          "name": "ui-ux-design-session-voice",
+          "type": "voice",
+          "privateRoles": [
+            "mentor-uiux",
+            "members-uiux",
+            "officers"
+          ]
+        },
+        {
+          "key": "uiux-afk",
+          "name": "ui-ux-design-afk",
+          "type": "voice",
+          "privateRoles": [
+            "mentor-uiux",
+            "members-uiux",
+            "officers"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "mobile",
+      "label": "Mobile App Development",
+      "registrantTrack": "Mobile App Development",
+      "category": "track-mobile",
+      "channels": [
+        {
+          "key": "mobile-chat",
+          "name": "mobile-app-development-chat",
+          "type": "text",
+          "topic": "Mobile App Development: chat for members, mentors and officers.",
+          "privateRoles": [
+            "mentor-mobile",
+            "members-mobile",
+            "officers"
+          ]
+        },
+        {
+          "key": "mobile-tracker",
+          "name": "mobile-app-development-session-tracker",
+          "type": "text",
+          "topic": "Mobile App Development: mentors and officers only. Log attendance, who answered, who was moved to AFK, and notes for each session.",
+          "privateRoles": [
+            "mentor-mobile",
+            "officers"
+          ]
+        },
+        {
+          "key": "mobile-session-voice",
+          "name": "mobile-app-development-session-voice",
+          "type": "voice",
+          "privateRoles": [
+            "mentor-mobile",
+            "members-mobile",
+            "officers"
+          ]
+        },
+        {
+          "key": "mobile-afk",
+          "name": "mobile-app-development-afk",
+          "type": "voice",
+          "privateRoles": [
+            "mentor-mobile",
+            "members-mobile",
+            "officers"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "aiml",
+      "label": "AI & Machine Learning",
+      "registrantTrack": "AI & Machine Learning",
+      "category": "track-aiml",
+      "channels": [
+        {
+          "key": "aiml-chat",
+          "name": "ai-machine-learning-chat",
+          "type": "text",
+          "topic": "AI & Machine Learning: chat for members, mentors and officers.",
+          "privateRoles": [
+            "mentor-aiml",
+            "members-aiml",
+            "officers"
+          ]
+        },
+        {
+          "key": "aiml-tracker",
+          "name": "ai-machine-learning-session-tracker",
+          "type": "text",
+          "topic": "AI & Machine Learning: mentors and officers only. Log attendance, who answered, who was moved to AFK, and notes for each session.",
+          "privateRoles": [
+            "mentor-aiml",
+            "officers"
+          ]
+        },
+        {
+          "key": "aiml-session-voice",
+          "name": "ai-machine-learning-session-voice",
+          "type": "voice",
+          "privateRoles": [
+            "mentor-aiml",
+            "members-aiml",
+            "officers"
+          ]
+        },
+        {
+          "key": "aiml-afk",
+          "name": "ai-machine-learning-afk",
+          "type": "voice",
+          "privateRoles": [
+            "mentor-aiml",
+            "members-aiml",
+            "officers"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "data",
+      "label": "Data Analysis",
+      "registrantTrack": "Data Analysis",
+      "category": "track-data",
+      "channels": [
+        {
+          "key": "data-chat",
+          "name": "data-analysis-chat",
+          "type": "text",
+          "topic": "Data Analysis: chat for members, mentors and officers.",
+          "privateRoles": [
+            "mentor-data",
+            "members-data",
+            "officers"
+          ]
+        },
+        {
+          "key": "data-tracker",
+          "name": "data-analysis-session-tracker",
+          "type": "text",
+          "topic": "Data Analysis: mentors and officers only. Log attendance, who answered, who was moved to AFK, and notes for each session.",
+          "privateRoles": [
+            "mentor-data",
+            "officers"
+          ]
+        },
+        {
+          "key": "data-session-voice",
+          "name": "data-analysis-session-voice",
+          "type": "voice",
+          "privateRoles": [
+            "mentor-data",
+            "members-data",
+            "officers"
+          ]
+        },
+        {
+          "key": "data-afk",
+          "name": "data-analysis-afk",
+          "type": "voice",
+          "privateRoles": [
+            "mentor-data",
+            "members-data",
+            "officers"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "fullstack",
+      "label": "Full Stack Development",
+      "registrantTrack": "Full Stack Development",
+      "category": "track-fullstack",
+      "channels": [
+        {
+          "key": "fullstack-chat",
+          "name": "full-stack-development-chat",
+          "type": "text",
+          "topic": "Full Stack Development: chat for members, mentors and officers.",
+          "privateRoles": [
+            "mentor-fullstack",
+            "members-fullstack",
+            "officers"
+          ]
+        },
+        {
+          "key": "fullstack-tracker",
+          "name": "full-stack-development-session-tracker",
+          "type": "text",
+          "topic": "Full Stack Development: mentors and officers only. Log attendance, who answered, who was moved to AFK, and notes for each session.",
+          "privateRoles": [
+            "mentor-fullstack",
+            "officers"
+          ]
+        },
+        {
+          "key": "fullstack-session-voice",
+          "name": "full-stack-development-session-voice",
+          "type": "voice",
+          "privateRoles": [
+            "mentor-fullstack",
+            "members-fullstack",
+            "officers"
+          ]
+        },
+        {
+          "key": "fullstack-afk",
+          "name": "full-stack-development-afk",
+          "type": "voice",
+          "privateRoles": [
+            "mentor-fullstack",
+            "members-fullstack",
+            "officers"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "cybersecurity",
+      "label": "Cybersecurity",
+      "registrantTrack": "Cybersecurity",
+      "category": "track-cybersecurity",
+      "channels": [
+        {
+          "key": "cybersecurity-chat",
+          "name": "cybersecurity-chat",
+          "type": "text",
+          "topic": "Cybersecurity: chat for members, mentors and officers.",
+          "privateRoles": [
+            "mentor-cybersecurity",
+            "members-cybersecurity",
+            "officers"
+          ]
+        },
+        {
+          "key": "cybersecurity-tracker",
+          "name": "cybersecurity-session-tracker",
+          "type": "text",
+          "topic": "Cybersecurity: mentors and officers only. Log attendance, who answered, who was moved to AFK, and notes for each session.",
+          "privateRoles": [
+            "mentor-cybersecurity",
+            "officers"
+          ]
+        },
+        {
+          "key": "cybersecurity-session-voice",
+          "name": "cybersecurity-session-voice",
+          "type": "voice",
+          "privateRoles": [
+            "mentor-cybersecurity",
+            "members-cybersecurity",
+            "officers"
+          ]
+        },
+        {
+          "key": "cybersecurity-afk",
+          "name": "cybersecurity-afk",
+          "type": "voice",
+          "privateRoles": [
+            "mentor-cybersecurity",
+            "members-cybersecurity",
+            "officers"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "backend",
+      "label": "Backend Development",
+      "registrantTrack": "Backend Development",
+      "category": "track-backend",
+      "channels": [
+        {
+          "key": "backend-chat",
+          "name": "backend-development-chat",
+          "type": "text",
+          "topic": "Backend Development: chat for members, mentors and officers.",
+          "privateRoles": [
+            "mentor-backend",
+            "members-backend",
+            "officers"
+          ]
+        },
+        {
+          "key": "backend-tracker",
+          "name": "backend-development-session-tracker",
+          "type": "text",
+          "topic": "Backend Development: mentors and officers only. Log attendance, who answered, who was moved to AFK, and notes for each session.",
+          "privateRoles": [
+            "mentor-backend",
+            "officers"
+          ]
+        },
+        {
+          "key": "backend-session-voice",
+          "name": "backend-development-session-voice",
+          "type": "voice",
+          "privateRoles": [
+            "mentor-backend",
+            "members-backend",
+            "officers"
+          ]
+        },
+        {
+          "key": "backend-afk",
+          "name": "backend-development-afk",
+          "type": "voice",
+          "privateRoles": [
+            "mentor-backend",
+            "members-backend",
+            "officers"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "frontend",
+      "label": "Frontend Development",
+      "registrantTrack": "Frontend Development",
+      "category": "track-frontend",
+      "channels": [
+        {
+          "key": "frontend-chat",
+          "name": "frontend-development-chat",
+          "type": "text",
+          "topic": "Frontend Development: chat for members, mentors and officers.",
+          "privateRoles": [
+            "mentor-frontend",
+            "members-frontend",
+            "officers"
+          ]
+        },
+        {
+          "key": "frontend-tracker",
+          "name": "frontend-development-session-tracker",
+          "type": "text",
+          "topic": "Frontend Development: mentors and officers only. Log attendance, who answered, who was moved to AFK, and notes for each session.",
+          "privateRoles": [
+            "mentor-frontend",
+            "officers"
+          ]
+        },
+        {
+          "key": "frontend-session-voice",
+          "name": "frontend-development-session-voice",
+          "type": "voice",
+          "privateRoles": [
+            "mentor-frontend",
+            "members-frontend",
+            "officers"
+          ]
+        },
+        {
+          "key": "frontend-afk",
+          "name": "frontend-development-afk",
+          "type": "voice",
+          "privateRoles": [
+            "mentor-frontend",
+            "members-frontend",
+            "officers"
+          ]
+        }
+      ]
+    }
+  ]
+}

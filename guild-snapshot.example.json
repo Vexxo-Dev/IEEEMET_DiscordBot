@@ -1,0 +1,13 @@
+{
+  "_comment": "Example server snapshot for a dry run without Discord: node src/cli-plan.js --guild-json guild-snapshot.example.json",
+  "roles": [
+    { "id": "000000000000000000", "name": "@everyone", "position": 0, "protectedReason": "everyone" },
+    { "id": "111111111111111111", "name": "Organizer", "position": 3 },
+    { "id": "222222222222222222", "name": "Camper", "position": 1 }
+  ],
+  "channels": [
+    { "id": "333333333333333333", "name": "Information", "type": "category", "parentId": null },
+    { "id": "444444444444444444", "name": "announcements", "type": "text", "parentId": "333333333333333333" },
+    { "id": "555555555555555555", "name": "general", "type": "text", "parentId": null }
+  ]
+}

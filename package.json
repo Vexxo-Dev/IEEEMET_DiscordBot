@@ -1,0 +1,19 @@
+{
+  "name": "ieeemet-camp-bot",
+  "private": true,
+  "version": "0.1.0",
+  "description": "IEEE MET SB tech camp bot. Phase 2: destructive /apply_template reset.",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "plan": "node src/cli-plan.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "discord.js": "^14.16.3",
+    "dotenv": "^16.4.5"
+  }
+}
