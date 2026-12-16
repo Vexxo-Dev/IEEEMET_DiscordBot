@@ -1,6 +1,6 @@
 # Tech camp bot
 
-Node.js bot for the IEEE MET SB tech camp. **Phase 2 only:** one slash command, `/apply_template`, that replaces the server's channels and removable roles with the configuration in [`template.json`](template.json).
+Node.js bot for the IEEE MET SB tech camp. Phase 2 `/apply_template` remains available. Phase 4 adds secure bot-to-backend infrastructure, runtime reliability, health checks, and persistent event logging.
 
 The bot has no database access. It only reads the template and talks to Discord. From Phase 3 on it will also call the website over HTTPS. It never receives incoming requests.
 
@@ -138,6 +138,55 @@ This command permanently deletes resources. Make a new server and do not test it
 8. Remove **Manage Roles** or **Manage Channels** from the bot, or place its role below a role to be deleted. The plan must block confirmation.
 9. Break `template.json`, restart, and run the command. It must report the problem without changing the server.
 10. Open **Server Settings → Audit Log** and verify the bot's reason on each operation.
+
+## 11. Phase 4 bot-to-backend infrastructure
+
+The bot now calls the Supabase `bot-api` Edge Function over HTTPS. The Edge Function is deployed with `--no-verify-jwt` because the bot authenticates with `BOT_API_KEY`, not a Supabase user session.
+
+### Additional environment variables
+
+| Name | Required | Meaning |
+|---|---|---|
+| `SITE_URL` | yes | HTTPS website/Supabase base URL, for example `https://your-project.supabase.co`. |
+| `BOT_API_KEY` | yes | Shared secret. It must match the Supabase secret `CAMP_BOT_API_KEY` and be at least 32 characters. |
+| `BACKEND_TIMEOUT_MS` | no | Request timeout. Default 5000. |
+| `BACKEND_MAX_RETRIES` | no | Bounded retries for transient failures. Default 2. |
+| `OUTBOX_FLUSH_MS` | no | Event flush interval. Default 15000. |
+| `OUTBOX_MAX_BYTES` | no | Maximum outbox size on disk. Default 5242880. |
+| `HEALTH_HOST` | no | Health server host. Default `127.0.0.1`. In a container, use `0.0.0.0`. |
+| `HEALTH_PORT` | no | Health server port. Default `0` (disabled). |
+
+### Health checks
+
+- `GET /healthz` returns `200` while the process is alive.
+- `GET /readyz` returns `200` only after Discord is connected, commands are registered, and shutdown has not started.
+- Health responses contain no secrets.
+
+### Runtime behavior
+
+- Gateway disconnects and reconnects are logged and recorded in the event outbox.
+- Events are stored in `DATA_DIR/outbox` and flushed only after the backend accepts them.
+- Retries happen only for transient failures: network errors, timeouts, HTTP 408, 429, and 5xx.
+- Authentication, validation, and permission failures do not retry.
+- Shutdown stops the health server, destroys the Discord client, records a shutdown event, flushes the outbox once, and exits.
+
+### Deploy the backend
+
+```bash
+supabase functions deploy bot-api --no-verify-jwt
+supabase secrets set CAMP_BOT_API_KEY="same-value-as-bot-BOT_API_KEY"
+```
+
+### Troubleshooting
+
+- `401 unauthorized`: `BOT_API_KEY` and `CAMP_BOT_API_KEY` do not match, or the key is shorter than 32 characters.
+- `429 rate_limited`: the bot exceeded the configured fixed-window limit. Wait one minute or raise `BOT_RATE_LIMIT_PER_MINUTE`.
+- `503 not_configured`: one of `CAMP_BOT_API_KEY`, `DISCORD_GUILD_ID`, `SUPABASE_URL`, or `SUPABASE_SERVICE_ROLE_KEY` is missing or invalid.
+- Events remain in `DATA_DIR/outbox`: the backend is unavailable or rejected them. Check bot logs and the Supabase function logs.
+
+### Future integration points
+
+The bot API already supports `log_events` and `resolve_camper`. Later phases can add actions for attendance and quizzes without changing the authentication, validation, or outbox pattern. Do not implement attendance, QR, or quizzes in Phase 4.
 
 ## 10. Known limitations
 

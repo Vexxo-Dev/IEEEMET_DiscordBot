@@ -12,6 +12,9 @@ COPY src ./src
 
 # fps.ms mounts its persistent volume here. Keep the outbox in this folder.
 ENV DATA_DIR=/data
+ENV HEALTH_HOST=0.0.0.0
+ENV HEALTH_PORT=8080
 VOLUME ["/data"]
+EXPOSE 8080
 
 CMD ["node", "src/index.js"]

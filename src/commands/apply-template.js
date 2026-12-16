@@ -8,6 +8,9 @@ import {
   SlashCommandBuilder,
 } from 'discord.js';
 import { config } from '../config.js';
+import { createLogger } from '../logger.js';
+
+const logger = createLogger({ secrets: [config.token, config.botApiKey] });
 import { loadTemplate, TemplateError } from '../template.js';
 import { liveSnapshot } from '../snapshot.js';
 import { buildPlan } from '../plan.js';
@@ -86,7 +89,7 @@ export async function handleApplyTemplate(interaction) {
   try {
     await fetchGuildResources(interaction.guild);
   } catch (error) {
-    console.error('[bot] Could not fetch server resources for reset plan:', error);
+    logger.error('apply_template.fetch_resources_failed', { error });
     await interaction.reply({
       content: 'Could not load the server roles and channels. Nothing was changed; try again.',
       flags: MessageFlags.Ephemeral,
@@ -175,7 +178,7 @@ export async function handlePlanButton(interaction) {
   try {
     await fetchGuildResources(interaction.guild);
   } catch (error) {
-    console.error('[bot] Could not refresh server resources before reset:', error);
+    logger.error('apply_template.refresh_resources_failed', { error });
     await interaction.editReply({
       content: 'Could not refresh the server roles and channels. Nothing was changed; run /apply_template again.',
       embeds: [],
@@ -212,9 +215,13 @@ export async function handlePlanButton(interaction) {
     dryRun: config.dryRun,
   });
 
-  console.log(
-    `[bot] apply_template reset by ${interaction.user.tag}: deleted ${result.deleted.length}, created ${result.created.length}, failed ${result.failed.length}${result.dryRun ? ' (dry run)' : ''}`,
-  );
+  logger.info('apply_template.completed', {
+    userId: interaction.user.id,
+    deleted: result.deleted.length,
+    created: result.created.length,
+    failed: result.failed.length,
+    dryRun: result.dryRun,
+  });
 
   await interaction.editReply({ embeds: [resultEmbed(result)], components: [] });
 }
