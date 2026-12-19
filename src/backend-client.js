@@ -123,5 +123,13 @@ export function createBackendClient({
     healthCheck: () => request('POST', '', { action: 'health_check' }),
     logEvents: (events) => request('POST', '', { action: 'log_events', events }),
     resolveCamper: (discordUserId) => request('POST', '', { action: 'resolve_camper', discordUserId }),
+    verifyQuizDiscord: (quizId, discordUserId) => request('POST', '', { action: 'quiz_verify_discord', quizId, discordUserId }),
+    submitQuizAnswer: (payload) => request('POST', '', { action: 'quiz_submit_answer', ...payload }),
+    closeQuizSession: (sessionId) => request('POST', '', { action: 'quiz_close_session', sessionId }),
+    markQuizPublished: (sessionId, channelId, messageId) => request('POST', '', { action: 'quiz_mark_published', sessionId, channelId, messageId }),
+    openDueQuizSessions: () => request('POST', '', { action: 'quiz_open_due' }),
+    listOverdueQuizSessions: () => request('POST', '', { action: 'quiz_list_overdue' }),
+    listUnpublishedQuizSessions: () => request('POST', '', { action: 'quiz_list_unpublished' }),
+    recoverQuizSessions: () => request('POST', '', { action: 'quiz_recover' }),
   };
 }

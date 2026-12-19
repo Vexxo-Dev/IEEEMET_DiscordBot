@@ -7,6 +7,7 @@ import { createHealthServer } from './health.js';
 import { createRuntime } from './runtime.js';
 import { registerCommands } from './register.js';
 import { commandData, handleApplyTemplate, handlePlanButton } from './commands/apply-template.js';
+import { publishPendingSessions, openDueSessions, recoverOverdueSessions, handleAnswerButton } from './quiz.js';
 
 const logger = createLogger({ secrets: [config.token, config.botApiKey] });
 
@@ -95,6 +96,8 @@ client.on(Events.VoiceStateUpdate, (oldState, newState) => {
 
 client.on(Events.ClientReady, () => {
   setTimeout(reconcileVoiceStates, 1000);
+  setTimeout(() => { publishPendingSessions({ backend, client, logger }); }, 2000);
+  setInterval(() => { publishPendingSessions({ backend, client, logger }); openDueSessions({ backend, logger }); recoverOverdueSessions({ backend, logger }); }, 30000);
 });
 client.on(Events.ShardResume, () => reconcileVoiceStates());
 
@@ -105,6 +108,10 @@ client.on(Events.InteractionCreate, async (interaction) => {
       return;
     }
     if (interaction.isButton()) {
+      if (interaction.customId?.startsWith('quizans|')) {
+        await handleAnswerButton(interaction, { backend, logger });
+        return;
+      }
       await handlePlanButton(interaction);
     }
   } catch (error) {
